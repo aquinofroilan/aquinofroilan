@@ -15,14 +15,14 @@ With a passion for clean design and functional interfaces, I build web applicati
 ```
 [ LANGUAGES BREAKDOWN ]
 
-Kotlin       --> 84,022 lines
-TypeScript   --> 58,357 lines
+Kotlin       --> 84,119 lines
+TypeScript   --> 61,351 lines
 Python       --> 7,281 lines
 JavaScript   --> 320 lines
 Java         --> 79 lines
 Others       --> 4,414 lines
 
-[ TOTAL LINES OF CODE: 154,473 ]
+[ TOTAL LINES OF CODE: 157,564 ]
 ```
 <!-- LANGUAGES BREAKDOWN END -->
 
