@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 0.779003858566284,
+  "elapsed_seconds"    : 0.940042018890381,
   "n_files"            : 1783,
   "n_lines"            : 179504,
-  "files_per_second"   : 2288.82049863208,
-  "lines_per_second"   : 230427.613452862,
+  "files_per_second"   : 1896.72372529117,
+  "lines_per_second"   : 190953.166340251,
   "report_file"        : "../output/cloc-output.json"},
 "Kotlin" :{
   "nFiles": 874,
