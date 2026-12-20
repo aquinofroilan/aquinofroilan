@@ -1,17 +1,17 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 0.940042018890381,
-  "n_files"            : 1783,
-  "n_lines"            : 179504,
-  "files_per_second"   : 1896.72372529117,
-  "lines_per_second"   : 190953.166340251,
+  "elapsed_seconds"    : 0.94427490234375,
+  "n_files"            : 1737,
+  "n_lines"            : 176366,
+  "files_per_second"   : 1839.50668993601,
+  "lines_per_second"   : 186773.999353629,
   "report_file"        : "../output/cloc-output.json"},
 "Kotlin" :{
-  "nFiles": 874,
-  "blank": 9055,
-  "comment": 797,
-  "code": 84119},
+  "nFiles": 843,
+  "blank": 8698,
+  "comment": 735,
+  "code": 81764},
 "TypeScript" :{
   "nFiles": 637,
   "blank": 5611,
@@ -23,10 +23,10 @@
   "comment": 1947,
   "code": 7281},
 "SQL" :{
-  "nFiles": 94,
-  "blank": 271,
+  "nFiles": 95,
+  "blank": 272,
   "comment": 304,
-  "code": 2925},
+  "code": 2933},
 "Prisma Schema" :{
   "nFiles": 1,
   "blank": 47,
@@ -37,31 +37,26 @@
   "blank": 37,
   "comment": 42,
   "code": 320},
-"GraphQL" :{
-  "nFiles": 16,
-  "blank": 60,
-  "comment": 0,
-  "code": 313},
 "Gradle" :{
   "nFiles": 2,
   "blank": 12,
   "comment": 0,
-  "code": 109},
+  "code": 107},
 "Bourne Shell" :{
   "nFiles": 1,
   "blank": 28,
   "comment": 118,
   "code": 102},
+"INI" :{
+  "nFiles": 4,
+  "blank": 20,
+  "comment": 0,
+  "code": 79},
 "Java" :{
   "nFiles": 4,
   "blank": 8,
   "comment": 22,
   "code": 79},
-"INI" :{
-  "nFiles": 4,
-  "blank": 20,
-  "comment": 0,
-  "code": 77},
 "DOS Batch" :{
   "nFiles": 1,
   "blank": 19,
@@ -73,7 +68,7 @@
   "comment": 2,
   "code": 10},
 "SUM": {
-  "blank": 16789,
-  "comment": 5151,
-  "code": 157564,
-  "nFiles": 1783} }
+  "blank": 16373,
+  "comment": 5089,
+  "code": 154904,
+  "nFiles": 1737} }
