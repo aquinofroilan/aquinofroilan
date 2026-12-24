@@ -9,13 +9,10 @@ import { WORKFLOWS, type Workflow, type PipelineNode } from "@/data/workflows-li
 // ─── Node type styles ─────────────────────────────────────────────────────────
 
 const NODE_STYLES: Record<PipelineNode["type"], string> = {
-    trigger:
-        "border-emerald-500/60 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
-    process:
-        "border-border/60 bg-muted/20 text-foreground",
+    trigger: "border-emerald-500/60 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
+    process: "border-border/60 bg-muted/20 text-foreground",
     ai: "border-primary/60 bg-primary/10 text-primary",
-    output:
-        "border-amber-500/60 bg-amber-500/10 text-amber-600 dark:text-amber-400",
+    output: "border-amber-500/60 bg-amber-500/10 text-amber-600 dark:text-amber-400",
 };
 
 const NODE_TYPE_LABEL: Record<PipelineNode["type"], string> = {
@@ -68,10 +65,7 @@ function EdgeArrow({ active }: { active: boolean }) {
     return (
         <ChevronRight
             size={14}
-            className={cn(
-                "shrink-0 transition-colors duration-300",
-                active ? "text-primary" : "text-border/60",
-            )}
+            className={cn("shrink-0 transition-colors duration-300", active ? "text-primary" : "text-border/60")}
         />
     );
 }
@@ -113,21 +107,14 @@ function PipelineSimulator({ workflow }: { workflow: Workflow }) {
         <div className="flex flex-col gap-3">
             {/* Pipeline row — py/my padding gives vertical room for scale transform */}
             <div className="overflow-x-auto -mx-1 px-1">
-            <div className="flex items-center gap-1 py-2 w-max min-w-full">
-                {workflow.nodes.map((node, i) => (
-                    <div key={node.id} className="flex items-center gap-1 shrink-0">
-                        <PipelineNodeBox
-                            node={node}
-                            isActive={isActive(i)}
-                            isDone={isDone(i)}
-                            isNext={isNext(i)}
-                        />
-                        {i < workflow.nodes.length - 1 && (
-                            <EdgeArrow active={isDone(i)} />
-                        )}
-                    </div>
-                ))}
-            </div>
+                <div className="flex items-center gap-1 py-2 w-max min-w-full">
+                    {workflow.nodes.map((node, i) => (
+                        <div key={node.id} className="flex items-center gap-1 shrink-0">
+                            <PipelineNodeBox node={node} isActive={isActive(i)} isDone={isDone(i)} isNext={isNext(i)} />
+                            {i < workflow.nodes.length - 1 && <EdgeArrow active={isDone(i)} />}
+                        </div>
+                    ))}
+                </div>
             </div>
 
             {/* Status bar */}
@@ -136,13 +123,11 @@ function PipelineSimulator({ workflow }: { workflow: Workflow }) {
                     {activeStep < 0 && "▸ idle — press run to simulate"}
                     {running && activeStep < nodeCount && (
                         <>
-                            <span className="text-primary animate-pulse">●</span>
-                            {" "}running · step {activeStep + 1}/{nodeCount} · {workflow.nodes[activeStep]?.label}
+                            <span className="text-primary animate-pulse">●</span> running · step {activeStep + 1}/
+                            {nodeCount} · {workflow.nodes[activeStep]?.label}
                         </>
                     )}
-                    {finished && (
-                        <span className="text-emerald-500 dark:text-emerald-400">✓ pipeline complete</span>
-                    )}
+                    {finished && <span className="text-emerald-500 dark:text-emerald-400">✓ pipeline complete</span>}
                 </span>
                 <div className="flex items-center gap-1.5">
                     <button
@@ -211,9 +196,7 @@ export function WorkflowsCard({ className }: { className?: string }) {
                 <span className="font-mono text-[10px] text-muted-foreground/60 uppercase tracking-widest select-none">
                     {selected.tag}
                 </span>
-                <p className="font-mono text-[11px] text-muted-foreground leading-relaxed">
-                    {selected.description}
-                </p>
+                <p className="font-mono text-[11px] text-muted-foreground leading-relaxed">{selected.description}</p>
             </div>
 
             {/* Legend */}

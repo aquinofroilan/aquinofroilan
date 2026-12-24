@@ -23,7 +23,6 @@ export const metadata: Metadata = {
 export default function Home() {
     return (
         <main className="py-10 w-11/12 max-w-7xl flex flex-col gap-6">
-
             {/* 00 · Hero — full width 3-col */}
             <FadeIn delay={0.05}>
                 <HeroSection />
@@ -68,7 +67,6 @@ export default function Home() {
             <FadeIn delay={0.45}>
                 <ContactMe />
             </FadeIn>
-
         </main>
     );
 }

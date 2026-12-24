@@ -5,10 +5,7 @@ export interface ContactFormState {
     message?: string;
 }
 
-export async function submitContactForm(
-    _prevState: ContactFormState,
-    formData: FormData,
-): Promise<ContactFormState> {
+export async function submitContactForm(_prevState: ContactFormState, formData: FormData): Promise<ContactFormState> {
     const name = formData.get("name")?.toString().trim() ?? "";
     const company = formData.get("company")?.toString().trim() ?? "";
     const email = formData.get("email")?.toString().trim() ?? "";

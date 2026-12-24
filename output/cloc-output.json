@@ -1,74 +1,90 @@
-{"header" : {
-  "cloc_url"           : "github.com/AlDanial/cloc",
-  "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 0.94427490234375,
-  "n_files"            : 1737,
-  "n_lines"            : 176366,
-  "files_per_second"   : 1839.50668993601,
-  "lines_per_second"   : 186773.999353629,
-  "report_file"        : "../output/cloc-output.json"},
-"Kotlin" :{
-  "nFiles": 843,
-  "blank": 8698,
-  "comment": 735,
-  "code": 81764},
-"TypeScript" :{
-  "nFiles": 637,
-  "blank": 5611,
-  "comment": 1895,
-  "code": 61351},
-"Python" :{
-  "nFiles": 137,
-  "blank": 1619,
-  "comment": 1947,
-  "code": 7281},
-"SQL" :{
-  "nFiles": 95,
-  "blank": 272,
-  "comment": 304,
-  "code": 2933},
-"Prisma Schema" :{
-  "nFiles": 1,
-  "blank": 47,
-  "comment": 4,
-  "code": 805},
-"JavaScript" :{
-  "nFiles": 11,
-  "blank": 37,
-  "comment": 42,
-  "code": 320},
-"Gradle" :{
-  "nFiles": 2,
-  "blank": 12,
-  "comment": 0,
-  "code": 107},
-"Bourne Shell" :{
-  "nFiles": 1,
-  "blank": 28,
-  "comment": 118,
-  "code": 102},
-"INI" :{
-  "nFiles": 4,
-  "blank": 20,
-  "comment": 0,
-  "code": 79},
-"Java" :{
-  "nFiles": 4,
-  "blank": 8,
-  "comment": 22,
-  "code": 79},
-"DOS Batch" :{
-  "nFiles": 1,
-  "blank": 19,
-  "comment": 20,
-  "code": 73},
-"PHP" :{
-  "nFiles": 1,
-  "blank": 2,
-  "comment": 2,
-  "code": 10},
-"SUM": {
-  "blank": 16373,
-  "comment": 5089,
-  "code": 154904,
-  "nFiles": 1737} }
+{
+    "header": {
+        "cloc_url": "github.com/AlDanial/cloc",
+        "cloc_version": "2.06",
+        "elapsed_seconds": 0.94427490234375,
+        "n_files": 1737,
+        "n_lines": 176366,
+        "files_per_second": 1839.50668993601,
+        "lines_per_second": 186773.999353629,
+        "report_file": "../output/cloc-output.json"
+    },
+    "Kotlin": {
+        "nFiles": 843,
+        "blank": 8698,
+        "comment": 735,
+        "code": 81764
+    },
+    "TypeScript": {
+        "nFiles": 637,
+        "blank": 5611,
+        "comment": 1895,
+        "code": 61351
+    },
+    "Python": {
+        "nFiles": 137,
+        "blank": 1619,
+        "comment": 1947,
+        "code": 7281
+    },
+    "SQL": {
+        "nFiles": 95,
+        "blank": 272,
+        "comment": 304,
+        "code": 2933
+    },
+    "Prisma Schema": {
+        "nFiles": 1,
+        "blank": 47,
+        "comment": 4,
+        "code": 805
+    },
+    "JavaScript": {
+        "nFiles": 11,
+        "blank": 37,
+        "comment": 42,
+        "code": 320
+    },
+    "Gradle": {
+        "nFiles": 2,
+        "blank": 12,
+        "comment": 0,
+        "code": 107
+    },
+    "Bourne Shell": {
+        "nFiles": 1,
+        "blank": 28,
+        "comment": 118,
+        "code": 102
+    },
+    "INI": {
+        "nFiles": 4,
+        "blank": 20,
+        "comment": 0,
+        "code": 79
+    },
+    "Java": {
+        "nFiles": 4,
+        "blank": 8,
+        "comment": 22,
+        "code": 79
+    },
+    "DOS Batch": {
+        "nFiles": 1,
+        "blank": 19,
+        "comment": 20,
+        "code": 73
+    },
+    "PHP": {
+        "nFiles": 1,
+        "blank": 2,
+        "comment": 2,
+        "code": 10
+    },
+    "SUM": {
+        "blank": 16373,
+        "comment": 5089,
+        "code": 154904,
+        "nFiles": 1737
+    }
+}

@@ -12,6 +12,7 @@ With a passion for clean design and functional interfaces, I build web applicati
 > Lines written across my repositories. Auto-updated weekly.
 
 <!-- LANGUAGES BREAKDOWN START -->
+
 ```
 [ LANGUAGES BREAKDOWN ]
 
@@ -24,6 +25,7 @@ Others       --> 4,109 lines
 
 [ TOTAL LINES OF CODE: 154,904 ]
 ```
+
 <!-- LANGUAGES BREAKDOWN END -->
 
 ### Want to connect?

@@ -98,9 +98,8 @@ export const HeroSection = async ({ className }: { className?: string }) => {
 
                 <div className="flex items-center gap-3 pt-2">
                     <Image
-                        priority
                         src={Me}
-                        quality={80}
+                        quality={95}
                         width={64}
                         height={64}
                         placeholder="blur"
