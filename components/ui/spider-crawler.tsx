@@ -146,9 +146,7 @@ export function SpiderCrawler() {
 
         // 1. Scan card perimeters for Spider
         const getSpiderCards = (): CardRect[] => {
-            const elements = document.querySelectorAll(
-                "main > div > div, main > div > section, .border.bg-card\\/60",
-            );
+            const elements = document.querySelectorAll("main > div > div, main > div > section, .border.bg-card\\/60");
             const cards: CardRect[] = [];
             const scrollY = window.scrollY;
 
@@ -374,12 +372,7 @@ export function SpiderCrawler() {
             for (let r = 0; r < matrix.length; r++) {
                 for (let c = 0; c < matrix[r].length; c++) {
                     if (matrix[r][c] === 1) {
-                        ctx.fillRect(
-                            c * pixelSize - size / 2,
-                            r * pixelSize - size / 2,
-                            pixelSize,
-                            pixelSize,
-                        );
+                        ctx.fillRect(c * pixelSize - size / 2, r * pixelSize - size / 2, pixelSize, pixelSize);
                     }
                 }
             }
@@ -430,12 +423,7 @@ export function SpiderCrawler() {
             for (let r = 0; r < matrix.length; r++) {
                 for (let c = 0; c < matrix[r].length; c++) {
                     if (matrix[r][c] === 1) {
-                        ctx.fillRect(
-                            c * pixelSize - sizeW / 2,
-                            r * pixelSize - sizeH / 2,
-                            pixelSize,
-                            pixelSize,
-                        );
+                        ctx.fillRect(c * pixelSize - sizeW / 2, r * pixelSize - sizeH / 2, pixelSize, pixelSize);
                     }
                 }
             }
@@ -561,11 +549,5 @@ export function SpiderCrawler() {
 
     if (pathname !== "/") return null;
 
-    return (
-        <canvas
-            ref={canvasRef}
-            aria-hidden="true"
-            className="fixed inset-0 pointer-events-none z-40 select-none"
-        />
-    );
+    return <canvas ref={canvasRef} aria-hidden="true" className="fixed inset-0 pointer-events-none z-40 select-none" />;
 }

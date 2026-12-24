@@ -19,9 +19,8 @@ export const ProfileCard = async ({ className }: { className?: string }) => {
                 <CardContent className="flex flex-row items-center gap-5 p-6">
                     <div className="shrink-0 md:block flex justify-center items-center">
                         <Image
-                            priority={true}
                             src={Me}
-                            quality={75}
+                            quality={95}
                             width={75}
                             height={75}
                             placeholder="blur"

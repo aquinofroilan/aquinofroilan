@@ -37,6 +37,9 @@ const nextConfig = {
             },
         ],
     },
+    agentRules: {
+        agentRules: false,
+    }
 };
 
 module.exports = nextConfig;
